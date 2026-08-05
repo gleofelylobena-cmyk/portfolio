@@ -159,12 +159,12 @@ const about: About = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "University of the Philippines",
+        description: <>Studied mathematics.</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Cabatuan National high School",
+        description: <>Studied STEM (Science, Technology, Engineering, and Mathematics).</>,
       },
     ],
   },
